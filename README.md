@@ -1,2 +1,14 @@
-# Data-Analyst-Bootcamp-
-Alex The Analyst Bootcamp - My Learning Journey 
+# Hi, I'm Abdul-Kareem 👋
+
+🌱 Learning Web Development
+
+💻 Skills:
+- HTML
+- CSS (Learning)
+- JavaScript (Next)
+
+🚀 Current Goal:
+Build projects and become a professional web developer.
+
+## Projects
+Coming soon...
